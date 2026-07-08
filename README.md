@@ -2,6 +2,8 @@
 
 A Rust-based SSH honeypot server with virtual filesystem emulation powered by SQLite, implementing a micro-DB architecture for scalable and deceptive Linux environment simulation.
 
+## WARNING!! THIS IS A PROTOTYPE AND IT IS EXTENSIVELY VIBE CODED, NEW FRAMEWORK WITH THE NECESSARY CHANGES IS UNDER DEVELOPMENT WILL SOON UPDATE ON THE SAME AND DELETE THIS REPO.
+
 ## Features
 
 - **SSH Server**: Accepts connections on configurable port (default: 2222)
